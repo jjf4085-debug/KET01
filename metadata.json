@@ -1,0 +1,6 @@
+{
+  "name": "KET Word Builder",
+  "description": "An interactive and engaging KET English vocabulary learning and spelling tool designed for young learners, featuring three difficulty levels, dynamic visual building blocks, speech synthesis, and custom learning plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
